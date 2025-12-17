@@ -1,0 +1,38 @@
+/* Pagination styles */
+
+.pagination {
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.page-item {
+    margin: 0;
+}
+
+.page-link {
+    border: 1px solid #c5e4ff;
+    border-radius: 8px;
+    color: #0b5ed7;
+    padding: 8px 12px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.page-link:hover {
+    background: #f0f9ff;
+    border-color: #0b5ed7;
+    color: #0b5ed7;
+}
+
+.page-item.active .page-link {
+    background: linear-gradient(135deg, #0b5ed7, #0dcaf0);
+    border-color: #0b5ed7;
+    color: white;
+}
+
+.page-item.disabled .page-link {
+    color: #9ca3af;
+    border-color: #e5e7eb;
+    cursor: not-allowed;
+}

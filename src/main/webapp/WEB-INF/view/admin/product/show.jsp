@@ -7,7 +7,7 @@
 
                 <head>
                     <meta charset="UTF-8">
-                    <title>Product</title>
+                    <title>Sản phẩm</title>
 
                     <!-- Bootstrap CSS -->
                     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
@@ -37,17 +37,17 @@
                                 <!-- Tiêu đề + Breadcrumb + Nút tạo mới -->
                                 <div class="d-flex flex-wrap align-items-center justify-content-between mb-4">
                                     <div>
-                                        <h1 class="h3 mb-1">Danh sách Product</h1>
+                                        <h1 class="h3 mb-1">Danh sách sản phẩm</h1>
                                         <nav aria-label="breadcrumb">
                                             <ol class="breadcrumb mb-0">
                                                 <li class="breadcrumb-item"><a href="/admin">Dashboard</a></li>
-                                                <li class="breadcrumb-item active" aria-current="page">Products</li>
+                                                <li class="breadcrumb-item active" aria-current="page">Sản phẩm</li>
                                             </ol>
                                         </nav>
                                     </div>
                                     <div class="d-flex align-items-center gap-2">
                                         <span class="text-secondary me-2">Tổng:
-                                            <strong>${fn:length(allUsers)}</strong></span>
+                                            <strong>${fn:length(allProducts)}</strong></span>
                                         <a href="/admin/product/create" class="btn btn-primary">
                                             <i class="fas fa-user-plus me-1"></i> Tạo mới
                                         </a>
@@ -61,7 +61,7 @@
                                     </div>
                                     <div class="card-body">
                                         <div class="table-responsive">
-                                            <table id="usersTable"
+                                            <table 
                                                 class="table table-hover table-striped align-middle mb-0">
                                                 <thead class="table-light">
                                                     <tr>

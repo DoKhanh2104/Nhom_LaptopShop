@@ -3,16 +3,16 @@
 */
 
 :root {
-    --brand-green: #37b24d;
-    --muted: #2e65d2;
-    --bg-light: #fbfffb;
+    --brand-blue: #0b5ed7;
+    --muted: #6b7280;
+    --bg-light: #f8fbff;
     --panel-bg: #ffffff;
     --max-width: 1200px;
 }
 
 /* Footer base */
 .site-footer {
-    background: linear-gradient(180deg, #fff, #fbfffb);
+    background: linear-gradient(180deg, #fff, #f8fbff);
     color: #374151;
     border-top: 1px solid #eef2f6;
     font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -36,7 +36,7 @@
 .footer-col h4 {
     margin: 0 0 10px 0;
     font-size: 16px;
-    color: #111827;
+    color: #0b2640;
     font-weight: 700;
 }
 
@@ -58,13 +58,13 @@
 }
 
 .footer-logo .logo-mark {
-    color: var(--brand-green);
+    color: var(--brand-blue);
     font-size: 22px;
     font-weight: 800;
 }
 
 .footer-logo .logo-name {
-    color: rgba(23, 54, 30, 0.95);
+    color: var(--brand-blue);
     font-weight: 600;
     font-size: 16px;
 }
@@ -91,7 +91,7 @@
 }
 
 .footer-col a:hover {
-    color: var(--brand-green);
+    color: var(--brand-blue);
     text-decoration: underline;
 }
 
@@ -113,12 +113,12 @@
 }
 
 .newsletter-form input[type="email"]:focus {
-    border-color: var(--brand-green);
-    box-shadow: 0 4px 16px rgba(55, 178, 77, 0.06);
+    border-color: var(--brand-blue);
+    box-shadow: 0 4px 16px rgba(11, 94, 215, 0.06);
 }
 
 .newsletter-form .btn-submit {
-    background: var(--brand-green);
+    background: var(--brand-blue);
     color: #fff;
     padding: 10px 14px;
     border: none;
@@ -129,7 +129,7 @@
 .newsletter-msg {
     margin-top: 8px;
     font-size: 13px;
-    color: #065f46;
+    color: #0b5ed7;
 }
 
 /* bottom area */
@@ -156,7 +156,7 @@
 }
 
 .social a:hover {
-    color: var(--brand-green);
+    color: var(--brand-blue);
 }
 
 /* back-to-top */
@@ -176,7 +176,7 @@
 .back-to-top:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 18px rgba(20, 20, 20, 0.06);
-    border-color: #e6f4ea;
+    border-color: #e0f0ff;
 }
 
 /* responsive */

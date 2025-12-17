@@ -3,7 +3,7 @@
 */
 
 :root {
-    --brand-green: #37b24d;
+    --brand-blue: #0b5ed7;
     --muted: #6b7280;
     --accent: #ffb74d;
     --bg: #ffffff;
@@ -45,14 +45,14 @@
 }
 
 .logo-mark {
-    color: var(--brand-green);
+    color: var(--brand-blue);
     font-weight: 800;
     font-size: 28px;
     letter-spacing: -0.6px;
 }
 
 .logo-name {
-    color: rgba(23, 54, 30, 0.95);
+    color: var(--brand-blue);
     font-weight: 600;
     margin-left: 6px;
     font-size: 18px;
@@ -83,8 +83,8 @@
 
 .nav-link:hover,
 .nav-link:focus {
-    color: var(--brand-green);
-    background: rgba(55, 178, 77, 0.04);
+    color: var(--brand-blue);
+    background: rgba(11, 94, 215, 0.04);
     text-decoration: none;
 }
 
@@ -123,8 +123,8 @@
 }
 
 .dropdown a:hover {
-    background: rgba(55, 178, 77, 0.04);
-    color: var(--brand-green);
+    background: rgba(11, 94, 215, 0.04);
+    color: var(--brand-blue);
 }
 
 /* right actions */
@@ -153,12 +153,16 @@
 .btn-icon:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 18px rgba(20, 20, 20, 0.06);
-    border-color: #e6f4ea;
-    background: #fbfff9;
+    border-color: #e0f0ff;
+    background: #f8fbff;
 }
 
 .cart-link {
     position: relative;
+}
+
+.cart-link svg {
+    stroke: var(--brand-blue) !important;
 }
 
 .cart-badge {
@@ -183,6 +187,22 @@
     justify-content: center;
     border-radius: 50%;
     overflow: hidden;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.profile-btn:hover {
+    box-shadow: 0 4px 12px rgba(11, 94, 215, 0.15);
+    border-radius: 50%;
+}
+
+.profile-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
 }
 
 /* hamburger */
@@ -290,21 +310,22 @@
 }
 
 .profile-dropdown {
-    position: absolute;
-    top: calc(100% + 8px);
-    right: 0;
-    background: #fff;
-    box-shadow: 0 10px 30px rgba(10, 10, 10, 0.08);
-    border-radius: 8px;
-    padding: 8px 6px;
+    position: absolute !important;
+    top: calc(100% + 12px) !important;
+    right: 0 !important;
+    background: #fff !important;
+    box-shadow: 0 12px 40px rgba(11, 94, 215, 0.15) !important;
+    border-radius: 12px !important;
+    padding: 16px 12px !important;
     display: none;
-    min-width: 180px;
-    z-index: 1200;
+    min-width: 300px !important;
+    z-index: 1200 !important;
+    border: 1px solid #e0f0ff !important;
 }
 
 .profile-menu:hover .profile-dropdown,
 .profile-menu:focus-within .profile-dropdown {
-    display: block;
+    display: block !important;
 }
 
 .profile-dropdown li {
@@ -313,14 +334,37 @@
 
 .profile-dropdown a {
     display: block;
-    padding: 8px 12px;
+    padding: 10px 14px;
     color: #374151;
     text-decoration: none;
-    border-radius: 6px;
+    border-radius: 8px;
     font-size: 15px;
+    transition: all 0.2s ease;
 }
 
 .profile-dropdown a:hover {
-    background: rgba(55, 178, 77, 0.05);
-    color: var(--brand-green);
+    background: rgba(11, 94, 215, 0.08);
+    color: var(--brand-blue);
+    padding-left: 16px;
+}
+
+.profile-dropdown form {
+    padding: 8px 6px;
+}
+
+.profile-dropdown button {
+    width: 100%;
+    padding: 10px 14px;
+    background: linear-gradient(135deg, #dc3545, #c82333);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.profile-dropdown button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(220, 53, 69, 0.2);
 }

@@ -1,11 +1,11 @@
-package com.example.demo;
+// package com.example.laptopshop;
 
-import org.springframework.boot.autoconfigure.SpringBootApplication;
+// import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@SpringBootApplication
-public class DemoApplicationTests {
-	public static void main(String[] args) {
-		System.out.println("Hello, World!");
-	}
+// @SpringBootApplication
+// public class laptopshopApplicationTests {
+// public static void main(String[] args) {
+// System.out.println("Hello, World!");
+// }
 
-}
+// }

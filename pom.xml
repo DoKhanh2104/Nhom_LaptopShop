@@ -10,10 +10,10 @@
 		<!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>demo</artifactId>
+	<artifactId>laptopshop</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>demo</name>
-	<description>Demo project for Spring Boot</description>
+	<name>laptopshop</name>
+	<description>laptopshop project for Spring Boot</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -54,17 +54,7 @@
 			<optional>true</optional>
 		</dependency>
 
-		<!-- Nhóm Persistence (CSDL) -->
-		<!-- Hỗ trợ làm việc với CSDL bằng entity, repository. -->
-		<dependency>
-			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter-data-jpa</artifactId>
-		</dependency>
-		<!-- JDBC driver để kết nối MySQL. -->
-		<dependency>
-			<groupId>com.mysql</groupId>
-			<artifactId>mysql-connector-j</artifactId>
-		</dependency>
+
 
 		<!-- Starter cho Spring Security. -->
 		<dependency>
@@ -95,8 +85,14 @@
 
 		<dependency>
 			<groupId>org.springframework.session</groupId>
-			<artifactId>spring-session-jdbc</artifactId>
+			<artifactId>spring-session-data-mongodb</artifactId>
 		</dependency>
+
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-data-mongodb</artifactId>
+		</dependency>
+
 
 
 

@@ -77,12 +77,15 @@
                     }
 
                     .btn-lg-custom {
-                        height: 44px;
-                        border-radius: 8px;
+                        height: 50px;
+                        border-radius: 12px;
                         display: inline-flex;
                         align-items: center;
+                        justify-content: center;
                         gap: .6rem;
-                        padding: 0 .9rem;
+                        padding: 0 1.5rem;
+                        font-weight: 600;
+                        font-size: 1rem;
                     }
 
                     .btn-buy {
@@ -92,9 +95,33 @@
                     }
 
                     .btn-cart {
-                        background: linear-gradient(180deg, #0b5ed7, #0a58ca);
+                        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
                         border: none;
                         color: white;
+                        position: relative;
+                        overflow: hidden;
+                        transition: all 0.3s ease;
+                        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+                    }
+
+                    .btn-cart:hover {
+                        transform: translateY(-2px);
+                        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+                        color: white;
+                    }
+
+                    .btn-shine {
+                        position: absolute;
+                        top: 0;
+                        left: -100%;
+                        width: 100%;
+                        height: 100%;
+                        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+                        transition: left 0.5s;
+                    }
+
+                    .btn-cart:hover .btn-shine {
+                        left: 100%;
                     }
 
                     .specs dt {
@@ -181,17 +208,20 @@
 
                                     <!-- Actions -->
                                     <div class="mb-3 d-flex gap-2">
-                                        <a href="/client/product/buy/${product.id}"
+                                        <!-- <a href="/client/product/buy/${product.id}"
                                             class="btn btn-buy btn-lg-custom btn-buy w-100">
                                             <i class="bi bi-bag-check-fill" aria-hidden="true"></i>
                                             Mua ngay
-                                        </a>
+                                        </a> -->
 
-                                        <a href="/client/cart/add/${product.id}"
-                                            class="btn btn-cart btn-lg-custom w-100">
-                                            <i class="bi bi-cart-plus-fill" aria-hidden="true"></i>
-                                            Thêm vào giỏ hàng
-                                        </a>
+                                        <form action="/add-product-to-cart/${product.id}" method="post" class="d-inline w-100">
+                                            <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}" />
+                                            <button type="submit" class="btn btn-cart btn-lg-custom w-100 position-relative">
+                                                <i class="bi bi-cart-plus-fill me-2" aria-hidden="true"></i>
+                                                <span>Thêm vào giỏ hàng</span>
+                                                <div class="btn-shine"></div>
+                                            </button>
+                                        </form>
                                     </div>
 
                                     <!-- Additional details -->

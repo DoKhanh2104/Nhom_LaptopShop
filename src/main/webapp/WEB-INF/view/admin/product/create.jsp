@@ -30,7 +30,7 @@
                                 <!-- Page header -->
                                 <div class="d-flex align-items-center justify-content-between mb-4">
                                     <div>
-                                        <h1 class="h3 mb-1">Create User</h1>
+                                        <h1 class="h3 mb-1">Create Product</h1>
                                         <nav aria-label="breadcrumb">
                                             <ol class="breadcrumb mb-0">
                                                 <li class="breadcrumb-item"><a href="/admin">Dashboard</a></li>
@@ -123,7 +123,7 @@
                                             </spring:bind>
 
                                             <!-- Đã bán -->
-                                            <spring:bind path="sold">
+                                            <!-- <spring:bind path="sold">
                                                 <div class="col-md-6">
                                                     <label for="sold" class="form-label">Đã bán</label>
                                                     <form:input path="sold" id="sold" type="number" min="0"
@@ -131,7 +131,7 @@
                                                         placeholder="Nhập số lượng đã bán" />
                                                     <form:errors path="sold" cssClass="invalid-feedback d-block" />
                                                 </div>
-                                            </spring:bind>
+                                            </spring:bind> -->
 
                                             <!-- Nhà sản xuất -->
                                             <spring:bind path="factory">
@@ -142,7 +142,10 @@
                                                         <form:option value="" label="-- Chọn nhà sản xuất --" />
                                                         <form:option value="ASUS" label="ASUS" />
                                                         <form:option value="DELL" label="DELL" />
-                                                        <form:option value="VICTUS" label="VICTUS" />
+                                                        <form:option value="DELL" label="LENOVO" />
+                                                        <form:option value="DELL" label="APPLE" />
+                                                        <form:option value="DELL" label="ACER" />
+                                                        <form:option value="VICTUS" label="LG" />
                                                     </form:select>
                                                     <form:errors path="factory" cssClass="invalid-feedback d-block" />
                                                 </div>
@@ -151,7 +154,7 @@
                                             <!-- Đối tượng sử dụng -->
                                             <spring:bind path="target">
                                                 <div class="col-md-6">
-                                                    <label for="target" class="form-label">Nhà sản xuất</label>
+                                                    <label for="target" class="form-label">Mục tiêu:</label>
                                                     <form:select path="target"
                                                         class="form-select ${status.error ? 'is-invalid' : ''}">
                                                         <form:option value="" label="-- Chọn mục tiêu --" />

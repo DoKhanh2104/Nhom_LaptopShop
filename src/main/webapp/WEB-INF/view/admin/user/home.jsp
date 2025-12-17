@@ -6,13 +6,12 @@
 
             <head>
                 <meta charset="UTF-8">
-                <title>User Home</title>
+                <title>Người dùng</title>
 
                 <!-- Bootstrap CSS -->
                 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
 
-                <!-- Simple-DataTables CSS -->
-                <link href="https://cdn.jsdelivr.net/npm/simple-datatables@9.0.3/dist/style.css" rel="stylesheet" />
+
 
                 <!-- Font Awesome -->
                 <script src="https://use.fontawesome.com/releases/v6.5.2/js/all.js" crossorigin="anonymous"></script>
@@ -34,11 +33,11 @@
                             <!-- Tiêu đề + Breadcrumb + Nút tạo mới -->
                             <div class="d-flex flex-wrap align-items-center justify-content-between mb-4">
                                 <div>
-                                    <h1 class="h3 mb-1">Danh sách User</h1>
+                                    <h1 class="h3 mb-1">Danh sách người dùng</h1>
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb mb-0">
                                             <li class="breadcrumb-item"><a href="/admin">Dashboard</a></li>
-                                            <li class="breadcrumb-item active" aria-current="page">Users</li>
+                                            <li class="breadcrumb-item active" aria-current="page">Người dùng</li>
                                         </ol>
                                     </nav>
                                 </div>
@@ -58,8 +57,7 @@
                                 </div>
                                 <div class="card-body">
                                     <div class="table-responsive">
-                                        <table id="usersTable"
-                                            class="table table-hover table-striped align-middle mb-0">
+                                        <table class="table table-hover table-striped align-middle mb-0">
                                             <thead class="table-light">
                                                 <tr>
                                                     <th style="min-width: 80px;">ID</th>
@@ -122,11 +120,7 @@
                 <jsp:include page="../layout/footer.jsp" />
                 <!-- JS Libraries -->
                 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-                <script
-                    src="https://cdn.jsdelivr.net/npm/simple-datatables@9.0.3/dist/umd/simple-datatables.min.js"></script>
 
-                <!-- Page JS -->
-                <script src="/js/users-home.js"></script>
             </body>
 
             </html>

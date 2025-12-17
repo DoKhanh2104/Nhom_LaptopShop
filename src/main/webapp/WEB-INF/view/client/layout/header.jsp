@@ -20,7 +20,7 @@
                     <ul class="nav-list">
                         <li><a href="${pageContext.request.contextPath}/" class="nav-link">Home</a></li>
                         <li><a href="${pageContext.request.contextPath}/shop" class="nav-link">Shop</a></li>
-                        <li><a href="#" class="nav-link">Shop Detail</a></li>
+                        <!-- <li><a href="#" class="nav-link">Shop Detail</a></li>
                         <li class="has-dropdown">
                             <a href="#" class="nav-link">Pages <span class="caret">▾</span></a>
                             <ul class="dropdown">
@@ -28,7 +28,7 @@
                                 <li><a href="#">FAQ</a></li>
                             </ul>
                         </li>
-                        <li><a href="#" class="nav-link">Contact</a></li>
+                        <li><a href="#" class="nav-link">Contact</a></li> -->
                     </ul>
                 </nav>
 
@@ -36,33 +36,31 @@
                 <div class="header-right">
                     <c:if test="${not empty pageContext.request.userPrincipal}">
                         <!-- cart link with badge (value from session or 0) -->
-                        <a class="btn-icon cart-link" href="${pageContext.request.contextPath}/cart"
+                        <a class="btn-icon cart-link" href="${pageContext.request.contextPath}/cart/show"
                             aria-label="View cart" title="Cart">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                                <path d="M6 7l1-3h10l1 3" stroke="#37b24d" stroke-width="1.5" stroke-linecap="round"
+                                <path d="M6 7l1-3h10l1 3" stroke="#0b5ed7" stroke-width="1.5" stroke-linecap="round"
                                     stroke-linejoin="round" />
-                                <path d="M6 7h12v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V7z" stroke="#37b24d"
+                                <path d="M6 7h12v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V7z" stroke="#0b5ed7"
                                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                                <path d="M9 10a3 3 0 0 1 6 0" stroke="#37b24d" stroke-width="1.5" stroke-linecap="round"
+                                <path d="M9 10a3 3 0 0 1 6 0" stroke="#0b5ed7" stroke-width="1.5" stroke-linecap="round"
                                     stroke-linejoin="round" />
                             </svg>
                             <span class="cart-badge" id="cartBadge">
-                                <c:out value="${sessionScope.cartCount}" default="0" />
+                                <c:out value="${sessionScope.sum}" />
                             </span>
                         </a>
 
                         <!-- Profile dropdown -->
                         <div class="profile-menu has-dropdown">
                             <button class="profile-btn" aria-label="Profile" id="profileBtn">
-                                <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
-                                    <circle cx="12" cy="8" r="3.2" fill="#f0f8f3" stroke="#37b24d" stroke-width="1" />
-                                    <path d="M4 20c1.6-4 6-6 8-6s6.4 2 8 6" fill="#f0f8f3" stroke="#37b24d"
-                                        stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
+                                <div width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
+                                    <img style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover;" src="/images/avatar/${sessionScope.avatar}" alt="">
+                                </div>
                             </button>
                             <ul class="dropdown profile-dropdown">
                                 <li><a href="${pageContext.request.contextPath}/profile">Quản lý tài khoản</a></li>
-                                <li><a href="${pageContext.request.contextPath}/orders">Quản lý mua hàng</a></li>
+                                <li><a href="${pageContext.request.contextPath}/history">Quản lý mua hàng</a></li>
                                 <li>
                                     <form method="post" action="/logout">
                                         <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}" />
@@ -86,16 +84,4 @@
                 </div>
             </div>
 
-            <!-- Search overlay (hidden by default) -->
-            <div class="search-overlay" id="searchOverlay" aria-hidden="true">
-                <div class="search-panel" role="search">
-                    <form action="${pageContext.request.contextPath}/search" method="get" class="search-form"
-                        onsubmit="document.getElementById('searchOverlay').classList.remove('show');">
-                        <input name="q" type="search" class="search-input"
-                            placeholder="Search products, e.g. apples, bananas..." aria-label="Search" />
-                        <button type="submit" class="search-go">Search</button>
-                        <button type="button" class="search-close" aria-label="Close search">✕</button>
-                    </form>
-                </div>
-            </div>
         </header>
